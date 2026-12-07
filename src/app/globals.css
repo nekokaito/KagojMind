@@ -173,3 +173,62 @@ html {
   }
 }
 
+
+/* Paper and lavender tones are shared by the existing semantic UI tokens. */
+:root {
+  --background: #fbf6f0;
+  --foreground: #382b35;
+  --card: #fffaf6;
+  --card-foreground: #382b35;
+  --popover: #fffaf6;
+  --popover-foreground: #382b35;
+  --primary: #765184;
+  --primary-foreground: #ffffff;
+  --secondary: #eae1f2;
+  --secondary-foreground: #46334f;
+  --muted: #f0e8e4;
+  --muted-foreground: #70616b;
+  --accent: #e9dff0;
+  --accent-foreground: #46334f;
+  --border: #e3d6d8;
+  --input: #c9b7c1;
+  --ring: #765184;
+  --sidebar: #f6eee9;
+  --sidebar-foreground: #382b35;
+  --sidebar-primary: #765184;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e6d9ef;
+  --sidebar-accent-foreground: #46334f;
+  --sidebar-border: #e3d6d8;
+  --sidebar-ring: #765184;
+}
+.dark {
+  --background: #28232c;
+  --foreground: #f4eaf0;
+  --card: #312a36;
+  --card-foreground: #f4eaf0;
+  --popover: #312a36;
+  --popover-foreground: #f4eaf0;
+  --primary: #d9bce9;
+  --primary-foreground: #302238;
+  --secondary: #45364e;
+  --secondary-foreground: #f4eaf0;
+  --muted: #3c3441;
+  --muted-foreground: #c5b5c2;
+  --accent: #493951;
+  --accent-foreground: #f4eaf0;
+  --border: #514555;
+  --input: #716076;
+  --ring: #d9bce9;
+  --sidebar: #302933;
+  --sidebar-foreground: #f4eaf0;
+  --sidebar-primary: #d9bce9;
+  --sidebar-primary-foreground: #302238;
+  --sidebar-accent: #493951;
+  --sidebar-accent-foreground: #f4eaf0;
+  --sidebar-border: #514555;
+  --sidebar-ring: #d9bce9;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
