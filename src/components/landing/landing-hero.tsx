@@ -29,14 +29,14 @@ export function LandingHero({
 }: LandingHeroProps) {
 
   return (
-    <section className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 pb-24 pt-20 sm:px-8 sm:pt-28 lg:grid-cols-[1fr_1.05fr] lg:gap-10 lg:pb-32 lg:pt-32">
+    <section className="relative mx-auto grid max-w-6xl items-center gap-8 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-[0.95fr_1.05fr] lg:gap-12 lg:py-20">
       <div className="relative z-10"
       >
         <h1
-          className="max-w-2xl text-4xl font-bold leading-[1.12] tracking-tight sm:text-5xl md:text-6xl xl:text-7xl"
+          className="max-w-2xl text-4xl font-semibold leading-[1.15] tracking-tight sm:text-5xl xl:text-6xl"
         >
           <TranslatedText k="landing.heroTitle" />{" "}
-          <span className="text-primary">
+          <span className="text-primary decoration-primary/30 decoration-[3px] underline-offset-8">
             <TranslatedText k="landing.heroHighlight" />
           </span>
         </h1>
@@ -93,7 +93,7 @@ export function LandingHero({
         </div>
       </div>
 
-      <div className="relative mx-auto w-full max-w-[600px] lg:ml-auto">
+      <div className="relative mx-auto w-full max-w-[640px] lg:ml-auto">
         {children}
       </div>
     </section>
