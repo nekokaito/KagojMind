@@ -46,7 +46,7 @@ export function StatCard({
             </p>
           </div>
 
-          <div className="flex size-9 items-center justify-center rounded-lg bg-muted">
+          <div className="flex size-9 items-center justify-center rounded-lg bg-secondary text-primary">
             <Icon className="size-4" />
           </div>
         </div>
