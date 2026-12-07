@@ -1,3 +1,4 @@
+import { KagojMindLogo } from "@/components/brand/kagojmind-logo";
 import { TranslatedText } from "@/components/i18n/translated-text";
 import type { TranslationKey } from "@/lib/i18n/translations";
 import Link from "next/link";
@@ -6,7 +7,6 @@ import {
   ArrowRight,
   Clock,
   FileText,
-  FolderOpen,
   RefreshCw,
 } from "lucide-react";
 
@@ -141,9 +141,7 @@ export async function RecentDocuments() {
 
       {recentDocuments.length === 0 ? (
         <div className="flex flex-col items-center px-5 py-12 text-center">
-          <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-muted">
-            <FolderOpen className="size-6 text-muted-foreground" />
-          </div>
+          <KagojMindLogo size={76} className="mb-4" />
 
           <h3 className="font-medium"><TranslatedText k="dashboard.noDocuments" /></h3>
 

@@ -1,5 +1,7 @@
 "use client";
 
+import { KagojMindLogo } from "@/components/brand/kagojmind-logo";
+
 import { TranslatedText } from "@/components/i18n/translated-text";
 
 import { useLanguage } from "@/components/i18n/language-provider";
@@ -90,9 +92,7 @@ export function DocumentList({ documents }: DocumentListProps) {
   if (documents.length === 0) {
     return (
       <Card className="flex min-h-72 flex-col items-center justify-center p-8 text-center">
-        <div className="mb-4 flex size-12 items-center justify-center rounded-xl bg-muted">
-          <FileText className="size-5" />
-        </div>
+        <KagojMindLogo size={76} className="mb-4" />
 
         <h3 className="font-medium"><TranslatedText k="documents.noDocumentsYet" /></h3>
 

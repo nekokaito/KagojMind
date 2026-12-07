@@ -1,5 +1,7 @@
 "use client";
 
+import { KagojMindLogo } from "@/components/brand/kagojmind-logo";
+
 import { TranslatedText } from "@/components/i18n/translated-text";
 
 import Link from "next/link";
@@ -9,7 +11,6 @@ import { useLanguage } from "@/components/i18n/language-provider";
 import { useEffect, useMemo, useRef, useState } from "react";
 
 import {
-  Bot,
   Check,
   ChevronDown,
   Clipboard,
@@ -17,7 +18,6 @@ import {
   Loader2,
   MessageSquare,
   Send,
-  Sparkles,
   User,
 } from "lucide-react";
 
@@ -218,9 +218,7 @@ export function AssistantWorkspace({ documents }: AssistantWorkspaceProps) {
       <div className="flex min-h-svh flex-col">
         <header className="flex h-16 items-center border-b px-6">
           <div className="flex items-center gap-3">
-            <div className="flex size-9 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-              <Sparkles className="size-4" />
-            </div>
+            <KagojMindLogo size={36} />
 
             <div>
               <h1 className="text-sm font-semibold"><TranslatedText k="assistant.title" /></h1>
@@ -233,9 +231,7 @@ export function AssistantWorkspace({ documents }: AssistantWorkspaceProps) {
 
         <div className="flex flex-1 items-center justify-center p-6">
           <div className="max-w-md text-center">
-            <div className="mx-auto mb-5 flex size-14 items-center justify-center rounded-2xl border bg-muted/40">
-              <FileText className="size-6 text-muted-foreground" />
-            </div>
+            <KagojMindLogo size={84} className="mx-auto mb-5" />
 
             <h2 className="text-xl font-semibold tracking-tight">
               <TranslatedText k="assistant.noDocumentReady" />
@@ -263,9 +259,7 @@ export function AssistantWorkspace({ documents }: AssistantWorkspaceProps) {
       <header className="sticky top-0 z-20 flex h-16 shrink-0 items-center justify-between border-b bg-background/95 px-4 backdrop-blur sm:px-6">
         <div className="flex min-w-0 items-center gap-3">
           <SidebarTrigger />
-          <div className="flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground">
-            <Sparkles className="size-4" />
-          </div>
+          <KagojMindLogo size={36} />
 
           <div className="min-w-0">
             <h1 className="text-sm font-semibold"><TranslatedText k="assistant.title" /></h1>
@@ -346,9 +340,7 @@ export function AssistantWorkspace({ documents }: AssistantWorkspaceProps) {
 
                 {isLoading && (
                   <div className="flex gap-3">
-                    <div className="flex size-8 shrink-0 items-center justify-center rounded-lg border bg-muted/30">
-                      <Bot className="size-4" />
-                    </div>
+                    <KagojMindLogo size={32} />
 
                     <div className="rounded-2xl border bg-muted/30 px-4 py-3">
                       <div className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -443,9 +435,7 @@ function EmptyState({
 
   return (
     <div className="flex flex-1 flex-col items-center justify-center py-16">
-      <div className="mb-5 flex size-14 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-sm">
-        <Sparkles className="size-6" />
-      </div>
+      <KagojMindLogo size={84} className="mb-5" />
 
       <h2 className="text-center text-2xl font-semibold tracking-tight">
         <TranslatedText k="assistant.emptyTitle" />
@@ -487,9 +477,7 @@ function MessageBubble({
   return (
     <div className={`flex gap-3 ${isUser ? "justify-end" : "justify-start"}`}>
       {!isUser && (
-        <div className="flex size-8 shrink-0 items-center justify-center rounded-lg border bg-muted/30">
-          <Bot className="size-4" />
-        </div>
+        <KagojMindLogo size={32} />
       )}
 
       <div className={`max-w-[85%] ${isUser ? "items-end" : "items-start"}`}>

@@ -1,0 +1,16 @@
+{
+  "name": "KagojMind",
+  "short_name": "KagojMind",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf6f0",
+  "theme_color": "#765184",
+  "icons": [
+    {
+      "src": "/brand/kagojmind-mascot.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}

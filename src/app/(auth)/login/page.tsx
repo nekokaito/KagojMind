@@ -4,6 +4,7 @@ import { TranslatedText } from "@/components/i18n/translated-text";
 
 import { Suspense, useState, type FormEvent } from "react";
 import Link from "next/link";
+import { KagojMindLogo } from "@/components/brand/kagojmind-logo";
 import { useRouter } from "next/navigation";
 
 import { useLanguage } from "@/components/i18n/language-provider";
@@ -52,7 +53,8 @@ function LoginForm() {
     <main className="flex min-h-screen items-center justify-center bg-background px-6 py-10">
       <div className="w-full max-w-md">
         <div className="mb-8 text-center">
-          <Link href="/" className="text-2xl font-bold tracking-tight">
+          <Link href="/" className="inline-flex flex-col items-center gap-3 text-2xl font-bold tracking-tight">
+            <KagojMindLogo size={64} />
             কাগজMind
           </Link>
 

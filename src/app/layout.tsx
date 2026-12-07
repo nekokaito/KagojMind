@@ -34,6 +34,7 @@ export const metadata: Metadata = {
     "Turn documents into knowledge with KagojMind. Upload PDFs and DOCX files, generate AI summaries, search document content, and ask questions with AI-powered answers.",
 
   applicationName: "KagojMind",
+  manifest: "/manifest.webmanifest",
 
   keywords: [
     "KagojMind",
@@ -52,13 +53,8 @@ export const metadata: Metadata = {
   category: "technology",
 
   icons: {
-    icon: [
-      {
-        url: "/brand/kagojmind-light.png",
-        type: "image/png",
-      },
-    ],
-    apple: "/brand/kagojmind-light.png",
+    icon: { url: "/brand/kagojmind-mascot.webp", type: "image/webp", sizes: "512x512" },
+    apple: "/brand/kagojmind-mascot.webp",
   },
 
   openGraph: {
@@ -95,8 +91,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#09090b" },
+    { media: "(prefers-color-scheme: light)", color: "#fbf6f0" },
+    { media: "(prefers-color-scheme: dark)", color: "#28232c" },
   ],
 };
 

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { KagojMindLogo } from "@/components/brand/kagojmind-logo";
 
-/** Decorative reading nook, with the existing brand mascot kept intact. */
+/** Decorative reading nook, with the canonical mascot kept intact. */
 export function CozyReadingRoom() {
   return (
     <div aria-hidden="true" className="relative isolate mx-auto aspect-[640/420] w-full max-w-[640px] overflow-hidden rounded-2xl">
