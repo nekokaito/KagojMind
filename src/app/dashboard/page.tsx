@@ -4,6 +4,8 @@ import { createClient, getCurrentUser } from "@/lib/supabase/server";
 import { DocumentUpload } from "@/components/documents/document-upload";
 import { DashboardHeader } from "@/components/dashboard/dashboard-header";
 import { RecentDocuments } from "@/components/dashboard/recent-documents";
+import Link from "next/link";
+import { KagojMindLogo } from "@/components/brand/kagojmind-logo";
 import { StatCard } from "@/components/dashboard/stat-card";
 
 export const dynamic = "force-dynamic";
@@ -63,13 +65,9 @@ export default async function DashboardPage() {
       <main className="p-4 md:p-6 lg:p-8">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-col gap-6">
-            <section className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+            <section className="flex flex-col gap-6 rounded-2xl border bg-secondary p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
               <div>
-                <p className="text-sm font-medium text-muted-foreground">
-                  <TranslatedText k="dashboard.workspace" />
-                </p>
-
-                <h1 className="mt-1 text-2xl font-semibold tracking-tight md:text-3xl">
+                <h1 className="text-3xl font-bold tracking-tight md:text-4xl">
                   <TranslatedText k="dashboard.heroTitle" />
                 </h1>
 
@@ -78,8 +76,17 @@ export default async function DashboardPage() {
                 </p>
               </div>
 
-              <DocumentUpload />
+              <div className="flex shrink-0 flex-col items-start gap-5 md:items-center">
+                <KagojMindLogo size={112} className="max-w-full" />
+                <DocumentUpload />
+              </div>
             </section>
+
+            <nav aria-label="Workspace shortcuts" className="flex flex-wrap gap-3">
+              <Link href="/assistant" className="rounded-lg border bg-card px-4 py-3 text-sm font-medium hover:bg-accent"><TranslatedText k="nav.assistant" /></Link>
+              <Link href="/collections" className="rounded-lg border bg-card px-4 py-3 text-sm font-medium hover:bg-accent"><TranslatedText k="nav.collections" /></Link>
+              <Link href="/search" className="rounded-lg border bg-card px-4 py-3 text-sm font-medium hover:bg-accent"><TranslatedText k="nav.search" /></Link>
+            </nav>
 
             <section
               className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
