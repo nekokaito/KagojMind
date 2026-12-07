@@ -87,10 +87,6 @@ export function RagVisualization() {
       className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:py-28"
     >
       <div className="mx-auto mb-12 max-w-2xl text-center">
-        <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-3 py-1.5 text-xs font-medium text-primary">
-          <Sparkles className="size-3.5" />
-          <TranslatedText k="rag.eyebrow" />
-        </div>
 
         <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
           <TranslatedText k="rag.title" />
@@ -102,7 +98,6 @@ export function RagVisualization() {
       </div>
 
       <div className="relative overflow-hidden rounded-3xl border border-border bg-card p-4 shadow-sm sm:p-7 lg:p-9">
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-primary/[0.04] via-transparent to-blue-500/[0.04]" />
 
         {/* RAG pipeline stages */}
         <div className="relative grid gap-5 md:grid-cols-4 md:gap-3">
