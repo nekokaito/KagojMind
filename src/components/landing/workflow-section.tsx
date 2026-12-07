@@ -3,7 +3,6 @@
 import { TranslatedText } from "@/components/i18n/translated-text";
 
 import Link from "next/link";
-import { motion } from "motion/react";
 import { ArrowRight, UploadCloud, BrainCircuit, MessageSquareText } from "lucide-react";
 
 
@@ -34,15 +33,7 @@ export function WorkflowSection() {
     <section id="how-it-works" className="border-y border-border/70 bg-muted/20">
       <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:py-28">
         <div className="grid items-center gap-14 lg:grid-cols-2">
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <p className="mb-3 text-sm font-semibold text-primary">
-              <TranslatedText k="landing.workflowEyebrow" />
-            </p>
+          <div>
             <h2 className="max-w-xl text-3xl font-bold tracking-tight sm:text-4xl">
               <TranslatedText k="landing.workflowTitle" />
             </h2>
@@ -56,17 +47,11 @@ export function WorkflowSection() {
               <TranslatedText k="landing.exploreAssistant" />
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
             </Link>
-          </motion.div>
+          </div>
 
           <div className="space-y-4">
-            {steps.map(({ icon: Icon, title, description, number }, index) => (
-              <motion.div
-                key={number}
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: index * 0.12 }}
-                className="flex gap-4 rounded-2xl border border-border bg-card p-5"
+            {steps.map(({ icon: Icon, title, description, number }) => (
+              <div key={number} className="flex gap-4 rounded-2xl border border-border bg-card p-5"
               >
                 <div className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   <Icon className="size-5" />
@@ -80,7 +65,7 @@ export function WorkflowSection() {
                     <TranslatedText k={description} />
                   </p>
                 </div>
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
