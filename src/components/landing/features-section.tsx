@@ -39,12 +39,12 @@ export function FeaturesSection() {
   return (
     <section
       id="features"
-      className="mx-auto max-w-7xl scroll-mt-24 px-5 py-24 sm:px-8 lg:py-32"
+      className="mx-auto max-w-6xl scroll-mt-24 px-5 py-8 sm:px-8"
     >
-      <div className="mx-auto mb-14 max-w-2xl text-center"
+      <div className="mb-6 max-w-2xl"
       >
         <h2
-          className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl"
+          className="text-2xl font-semibold tracking-tight sm:text-3xl"
         >
           <TranslatedText k="landing.featuresTitle" />
         </h2>
@@ -57,10 +57,10 @@ export function FeaturesSection() {
 
       <div className="grid divide-y rounded-xl border bg-card sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4">
         {features.map(({ icon: Icon, title, description }) => (
-          <article key={title} className="p-6 sm:border-r sm:last:border-r-0"
+          <article key={title} className="p-5 sm:border-r sm:even:border-r-0 lg:even:border-r lg:last:border-r-0"
           >
-            <div className="mb-8 flex items-center justify-between">
-              <div className="flex size-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
+            <div className="mb-4 flex items-center">
+              <div className="flex size-9 items-center justify-center text-primary">
                 <Icon className="size-5" />
               </div>
             </div>
