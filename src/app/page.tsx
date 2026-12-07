@@ -17,12 +17,7 @@ export default function HomePage() {
   const { user, authLoading, signingOut, signOut } = useLandingAuth();
 
   return (
-    <main className="min-h-screen overflow-hidden bg-background text-foreground">
-      <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-        <div className="absolute left-1/2 top-[-280px] h-[500px] w-[700px] -translate-x-1/2 rounded-full bg-primary/[0.08] blur-[120px]" />
-        <div className="absolute right-[-200px] top-[650px] h-[400px] w-[400px] rounded-full bg-blue-500/[0.06] blur-[110px]" />
-      </div>
-
+    <main className="cozy-landing min-h-screen overflow-hidden bg-background text-foreground">
       <LandingNavbar
         user={user}
         authLoading={authLoading}
