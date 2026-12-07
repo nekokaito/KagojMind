@@ -14,7 +14,6 @@ import {
   LogOut,
   Search,
   Settings,
-  Sparkles,
 } from "lucide-react";
 
 import { createClient } from "@/lib/supabase/client";
@@ -27,7 +26,6 @@ import {
   SidebarFooter,
   SidebarGroup,
   SidebarGroupContent,
-  SidebarGroupLabel,
   SidebarHeader,
   SidebarMenu,
   SidebarMenuButton,
@@ -195,9 +193,8 @@ export function AppSidebar() {
       </SidebarHeader>
 
       {/* Navigation */}
-      <SidebarContent>
+      <SidebarContent className="px-2 py-3">
         <SidebarGroup>
-          <SidebarGroupLabel><TranslatedText k="nav.workspace" /></SidebarGroupLabel>
 
           <SidebarGroupContent>
             <SidebarMenu>
@@ -213,6 +210,7 @@ export function AppSidebar() {
                     <SidebarMenuButton
                       asChild
                       isActive={active}
+                      className="min-h-10 rounded-lg"
                       tooltip={item.title}
                     >
                       <Link href={item.href}>
@@ -229,7 +227,6 @@ export function AppSidebar() {
 
         {/* Account navigation */}
         <SidebarGroup>
-          <SidebarGroupLabel><TranslatedText k="nav.account" /></SidebarGroupLabel>
 
           <SidebarGroupContent>
             <SidebarMenu>
@@ -240,6 +237,7 @@ export function AppSidebar() {
                     pathname === "/settings" ||
                     pathname.startsWith("/settings/")
                   }
+                  className="min-h-10 rounded-lg"
                   tooltip={t("nav.settings")}
                 >
                   <Link href="/settings">
