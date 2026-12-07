@@ -2,7 +2,6 @@
 
 import { TranslatedText } from "@/components/i18n/translated-text";
 
-import { motion } from "motion/react";
 import {
   BrainCircuit,
   Check,
@@ -12,7 +11,6 @@ import {
   MessageSquareText,
   Sparkles,
   UploadCloud,
-  Zap,
 } from "lucide-react";
 
 import { KagojMindLogo } from "@/components/brand/kagojmind-logo";
@@ -28,16 +26,8 @@ export function ProductPreview() {
 
   return (
     <>
-      <div className="absolute -inset-5 rounded-[2rem] bg-gradient-to-br from-primary/10 via-violet-500/[0.06] to-blue-500/10 blur-2xl" />
 
-      <motion.div
-        animate={{ y: [0, -8, 0] }}
-        transition={{
-          duration: 6,
-          repeat: Infinity,
-          ease: "easeInOut",
-        }}
-        className="relative overflow-hidden rounded-2xl border border-border/80 bg-card shadow-2xl shadow-black/[0.08] dark:shadow-black/30"
+      <div className="relative overflow-hidden rounded-2xl border border-border/80 bg-card shadow-sm"
       >
         <div className="flex items-center justify-between border-b border-border px-4 py-3.5 sm:px-5">
           <div className="flex items-center gap-2">
@@ -47,9 +37,6 @@ export function ProductPreview() {
 
             <span className="text-sm font-semibold">KagojMind</span>
 
-            <span className="hidden rounded-md border border-border px-2 py-0.5 text-[10px] text-muted-foreground sm:inline">
-              AI WORKSPACE
-            </span>
           </div>
 
           <div className="flex gap-1.5" aria-hidden="true">
@@ -149,11 +136,7 @@ export function ProductPreview() {
               </div>
             </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1, duration: 0.6 }}
-              className="mt-3 rounded-xl border border-primary/20 bg-primary/[0.04] p-3"
+            <div className="mt-3 rounded-xl border border-primary/20 bg-primary/[0.04] p-3"
             >
               <div className="flex items-center gap-2">
                 <MessageSquareText className="size-3.5 text-primary" />
@@ -177,34 +160,11 @@ export function ProductPreview() {
                 <FileSearch className="size-3" />
                 <TranslatedText k="landing.previewSource" />
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
-      </motion.div>
+      </div>
 
-      <motion.div
-        animate={{ y: [0, 7, 0], rotate: [0, 1, 0] }}
-        transition={{
-          duration: 4.5,
-          repeat: Infinity,
-          ease: "easeInOut",
-        }}
-        className="absolute -right-3 top-[18%] hidden items-center gap-2 rounded-xl border border-border bg-card/95 px-3 py-2.5 shadow-xl backdrop-blur sm:flex sm:-right-5"
-      >
-        <div className="flex size-8 items-center justify-center rounded-lg bg-emerald-500/10 text-emerald-500">
-          <Zap className="size-4" />
-        </div>
-
-        <div>
-          <p className="text-xs font-semibold">
-            <TranslatedText k="landing.floatingBadgeTitle" />
-          </p>
-
-          <p className="mt-0.5 text-[10px] text-muted-foreground">
-            <TranslatedText k="landing.floatingBadgeDescription" />
-          </p>
-        </div>
-      </motion.div>
     </>
   );
 }
