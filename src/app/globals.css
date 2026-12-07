@@ -232,3 +232,48 @@ html {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* The landing page is styled separately from the working document interface. */
+.cozy-landing {
+  --background: #fcf2e9;
+  --foreground: #4c2937;
+  --card: #fff8f2;
+  --card-foreground: #4c2937;
+  --primary: #785184;
+  --primary-foreground: #fff;
+  --muted-foreground: #765563;
+  --border: #ead5d7;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23b89687' opacity='.035' filter='url(%23n)' d='M0 0h160v160H0z'/%3E%3C/svg%3E");
+}
+.dark .cozy-landing {
+  --background: #28232c;
+  --foreground: #f4eaf0;
+  --card: #312a36;
+  --card-foreground: #f4eaf0;
+  --primary: #d9bce9;
+  --primary-foreground: #302238;
+  --muted-foreground: #c5b5c2;
+  --border: #514555;
+}
+.paper-heading {
+  font-family: ui-rounded, "Arial Rounded MT Bold", var(--font-noto-sans), var(--font-noto-bengali), sans-serif;
+}
+.paper-underline {
+  text-decoration: underline;
+  text-decoration-color: #d6afc5;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 9px;
+  text-decoration-skip-ink: none;
+}
+.paper-feature-strip::before {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 20px;
+  top: -5px;
+  left: 7px;
+  background: #edc38c;
+  opacity: .65;
+  transform: rotate(-24deg);
+  pointer-events: none;
+}

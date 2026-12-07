@@ -28,22 +28,22 @@ export function LandingNavbar({
   const { t } = useLanguage();
 
   return (
-    <header className="sticky top-0 z-50 bg-background px-3 pt-3 sm:px-6">
-      <div className="mx-auto flex min-h-14 max-w-6xl items-center justify-between gap-2 rounded-2xl border bg-card px-3 sm:gap-4 sm:px-5">
+    <header className="relative z-50 px-3 pt-3 sm:px-6">
+      <div className="mx-auto flex min-h-14 max-w-[1440px] items-center justify-between gap-2 rounded-[2rem] border bg-card/95 px-3 sm:gap-4 sm:px-5">
         <Link
           href="/"
-          className="group flex shrink-0 items-center gap-2.5"
+          className="group flex shrink-0 items-center gap-2"
           aria-label="KagojMind home"
         >
           <KagojMindLogo size={32} />
-          <span className="text-base font-semibold tracking-tight sm:text-lg">
-            কাগজ Mind<span className="text-primary">.</span>
+          <span className="paper-heading hidden min-[420px]:inline text-base font-bold tracking-tight sm:text-xl">
+            KagojMind
           </span>
         </Link>
 
         <nav
           aria-label="Main navigation"
-          className="hidden items-center gap-7 md:flex"
+          className="hidden items-center gap-7 lg:flex"
         >
           <a
             href="#features"
@@ -76,7 +76,7 @@ export function LandingNavbar({
             <>
               <Link
                 href="/dashboard"
-                className="hidden items-center gap-2 rounded-lg border border-border px-3.5 py-2 text-sm font-medium transition-colors hover:bg-muted sm:inline-flex"
+                className="hidden items-center gap-2 rounded-full border border-border px-3.5 py-2 text-sm font-medium transition-colors hover:bg-muted sm:inline-flex"
               >
                 <LayoutDashboard className="size-4" />
                 <TranslatedText k="landing.dashboard" />
@@ -107,7 +107,7 @@ export function LandingNavbar({
               </Link>
               <Link
                 href="/register"
-                className="inline-flex items-center gap-2 rounded-lg bg-primary px-3.5 py-2 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:opacity-90 active:scale-[0.98] sm:px-4"
+                className="inline-flex items-center gap-2 rounded-full bg-primary px-3.5 py-2 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:opacity-90 active:scale-[0.98] sm:px-4"
               >
                 <TranslatedText k="landing.signup" />
                 <ArrowUpRight className="size-4" />

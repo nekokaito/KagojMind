@@ -9,7 +9,7 @@ import {
   LandingCTA,
   LandingFooter,
 } from "@/components/landing";
-import { CozyReadingRoom } from "@/components/brand/cozy-reading-room";
+import { LandingReadingNook } from "@/components/landing/landing-reading-nook";
 import { TranslatedText } from "@/components/i18n/translated-text";
 import { RagVisualization } from "@/components/landing/rag-visualization";
 import { useLandingAuth } from "@/hooks/use-landing-auth";
@@ -27,14 +27,14 @@ export default function HomePage() {
       />
 
       <LandingHero user={user} authLoading={authLoading}>
-        <CozyReadingRoom />
+        <LandingReadingNook />
       </LandingHero>
 
       <FeaturesSection />
-      <section className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
+      <section id="product-demo" className="mx-auto grid max-w-[1320px] scroll-mt-24 items-center gap-10 px-6 py-12 sm:px-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
         <ProductPreview />
         <div>
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 className="paper-heading text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
             <TranslatedText k="landing.featureChatTitle" />
           </h2>
           <p className="mt-4 max-w-md text-base leading-7 text-muted-foreground">

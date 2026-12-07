@@ -343,7 +343,8 @@ export const translations = {
     "landing.heroHighlight": "into knowledge.",
     "landing.heroDescription":
       "Turn your PDFs and DOCX files into knowledge. Summarize documents, ask questions in natural language, and find the information that matters.",
-    "landing.start": "Let's start",
+    "landing.start": "Get started",
+    "landing.demo": "See how it works",
     "landing.createAccount": "Create a free account",
     "landing.openDashboard": "Open dashboard",
     "landing.login": "Log in",
@@ -797,7 +798,8 @@ export const translations = {
     "landing.heroHighlight": "জ্ঞানে রূপান্তর করুন।",
     "landing.heroDescription":
       "আপনার PDF ও DOCX ফাইলকে জ্ঞানে রূপান্তর করুন। ডকুমেন্টের সারাংশ তৈরি করুন, স্বাভাবিক ভাষায় প্রশ্ন করুন এবং প্রয়োজনীয় তথ্য খুঁজে নিন।",
-    "landing.start": "শুরু করা যাক",
+    "landing.start": "শুরু করুন",
+    "landing.demo": "কীভাবে কাজ করে দেখুন",
     "landing.createAccount": "বিনামূল্যে অ্যাকাউন্ট খুলুন",
     "landing.openDashboard": "ড্যাশবোর্ড খুলুন",
     "landing.login": "লগইন",
