@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { gemini } from "@/lib/ai/gemini";
+import { getGeminiClient } from "@/lib/ai/gemini";
 
 export const runtime = "nodejs";
 
@@ -8,7 +8,7 @@ export async function GET() {
   try {
     const models = [];
 
-    for await (const model of await gemini.models.list()) {
+    for await (const model of await getGeminiClient().models.list()) {
       models.push({
         name: model.name,
         displayName: model.displayName,

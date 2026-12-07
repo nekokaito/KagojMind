@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { gemini } from "@/lib/ai/gemini";
+import { getGeminiClient } from "@/lib/ai/gemini";
 import { createClient } from "@/lib/supabase/server";
 
 export const runtime = "nodejs";
@@ -71,7 +71,7 @@ async function generateSummary(prompt: string) {
     try {
       console.log(`Trying Gemini summary model: ${model}`);
 
-      const response = await gemini.models.generateContent({
+      const response = await getGeminiClient().models.generateContent({
         model,
         contents: prompt,
         config: {

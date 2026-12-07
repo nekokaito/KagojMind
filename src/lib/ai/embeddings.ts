@@ -1,4 +1,4 @@
-import { gemini } from "@/lib/ai/gemini";
+import { getGeminiClient } from "@/lib/ai/gemini";
 
 const EMBEDDING_MODEL = "gemini-embedding-2";
 const EMBEDDING_DIMENSIONS = 768;
@@ -13,7 +13,7 @@ function buildQueryInput(text: string) {
 }
 
 async function embedText(text: string) {
-  const response = await gemini.models.embedContent({
+  const response = await getGeminiClient().models.embedContent({
     model: EMBEDDING_MODEL,
     contents: text,
     config: {

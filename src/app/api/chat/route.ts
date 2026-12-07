@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { gemini } from "@/lib/ai/gemini";
+import { getGeminiClient } from "@/lib/ai/gemini";
 import { embedQuery } from "@/lib/ai/embeddings";
 import { createClient } from "@/lib/supabase/server";
 
@@ -8,6 +8,7 @@ export const runtime = "nodejs";
 export const maxDuration = 60;
 
 const GENERATION_MODELS = [
+  "gemini-4-hydrogen",
   "gemini-3.8-flash",
   "gemini-3.7-flash",
   "gemini-3.6-flash",
@@ -107,7 +108,7 @@ async function generateAnswer(prompt: string) {
     try {
       console.log(`Trying Gemini model: ${model}`);
 
-      const response = await gemini.models.generateContent({
+      const response = await getGeminiClient().models.generateContent({
         model,
         contents: prompt,
         config: {

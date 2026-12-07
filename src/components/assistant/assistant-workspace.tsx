@@ -131,7 +131,26 @@ export function AssistantWorkspace({ documents }: AssistantWorkspaceProps) {
         }),
       });
 
-      const data = (await response.json()) as ChatResponse;
+      const rawText = await response.text();
+      let data: ChatResponse | null = null;
+
+      if (rawText) {
+        try {
+          data = JSON.parse(rawText) as ChatResponse;
+        } catch {
+          throw new Error(
+            response.ok
+              ? "Received an invalid response from the server."
+              : `Server error (${response.status}). Please try again.`,
+          );
+        }
+      }
+
+      if (!data) {
+        throw new Error(
+          `Empty response from server (${response.status}). Please try again.`,
+        );
+      }
 
       if (data.errorType === "AI_BUSY" && data.answer) {
         const answer = data.answer;
