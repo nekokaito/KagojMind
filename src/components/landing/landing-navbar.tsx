@@ -28,15 +28,15 @@ export function LandingNavbar({
   const { t } = useLanguage();
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border/60 bg-background">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
+    <header className="sticky top-0 z-50 bg-background px-3 pt-3 sm:px-6">
+      <div className="mx-auto flex min-h-14 max-w-6xl items-center justify-between gap-2 rounded-2xl border bg-card px-3 sm:gap-4 sm:px-5">
         <Link
           href="/"
           className="group flex shrink-0 items-center gap-2.5"
           aria-label="KagojMind home"
         >
-          <KagojMindLogo />
-          <span className="text-lg font-bold tracking-tight">
+          <KagojMindLogo size={32} />
+          <span className="text-base font-semibold tracking-tight sm:text-lg">
             কাগজ Mind<span className="text-primary">.</span>
           </span>
         </Link>
