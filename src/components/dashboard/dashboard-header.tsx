@@ -12,7 +12,7 @@ import { LanguageToggle } from "../i18n/language-toggle";
 export function DashboardHeader() {
   const { t } = useLanguage();
   return (
-    <header className="flex h-16 items-center gap-4 border-b px-4 md:px-6">
+    <header className="flex h-16 items-center gap-4 border-b bg-card px-4 md:px-6">
       <SidebarTrigger />
 
       <DocumentSearch />
