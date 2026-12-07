@@ -5,7 +5,8 @@ import { DocumentUpload } from "@/components/documents/document-upload";
 import { DashboardHeader } from "@/components/dashboard/dashboard-header";
 import { RecentDocuments } from "@/components/dashboard/recent-documents";
 import Link from "next/link";
-import { KagojMindLogo } from "@/components/brand/kagojmind-logo";
+import { CozyReadingRoom } from "@/components/brand/cozy-reading-room";
+import { ArrowRight, Folder, Search, MessageSquare } from "lucide-react";
 import { StatCard } from "@/components/dashboard/stat-card";
 
 export const dynamic = "force-dynamic";
@@ -65,7 +66,7 @@ export default async function DashboardPage() {
       <main className="p-4 md:p-6 lg:p-8">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-col gap-6">
-            <section className="flex flex-col gap-6 rounded-2xl border bg-secondary p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
+            <section className="grid items-center gap-5 overflow-hidden rounded-2xl border bg-card p-5 sm:p-7 md:grid-cols-[1fr_0.85fr]">
               <div>
                 <h1 className="text-3xl font-bold tracking-tight md:text-4xl">
                   <TranslatedText k="dashboard.heroTitle" />
@@ -74,22 +75,23 @@ export default async function DashboardPage() {
                 <p className="mt-2 max-w-2xl text-sm text-muted-foreground md:text-base">
                   <TranslatedText k="dashboard.heroDescription" />
                 </p>
+                <div className="mt-5"><DocumentUpload /></div>
               </div>
-
-              <div className="flex shrink-0 flex-col items-start gap-5 md:items-center">
-                <KagojMindLogo size={112} className="max-w-full" />
-                <DocumentUpload />
-              </div>
+              <CozyReadingRoom />
             </section>
 
-            <nav aria-label="Workspace shortcuts" className="flex flex-wrap gap-3">
-              <Link href="/assistant" className="rounded-lg border bg-card px-4 py-3 text-sm font-medium hover:bg-accent"><TranslatedText k="nav.assistant" /></Link>
-              <Link href="/collections" className="rounded-lg border bg-card px-4 py-3 text-sm font-medium hover:bg-accent"><TranslatedText k="nav.collections" /></Link>
-              <Link href="/search" className="rounded-lg border bg-card px-4 py-3 text-sm font-medium hover:bg-accent"><TranslatedText k="nav.search" /></Link>
+            <nav aria-label="Workspace shortcuts" className="grid gap-3 sm:grid-cols-3">
+              <Link href="/assistant" className="flex items-center gap-3 rounded-xl border bg-card px-4 py-4 text-sm font-medium transition-colors hover:bg-accent"><MessageSquare className="size-5 text-primary" /><TranslatedText k="nav.assistant" /><ArrowRight className="ml-auto size-4 text-muted-foreground" /></Link>
+              <Link href="/collections" className="flex items-center gap-3 rounded-xl border bg-card px-4 py-4 text-sm font-medium transition-colors hover:bg-accent"><Folder className="size-5 text-primary" /><TranslatedText k="nav.collections" /><ArrowRight className="ml-auto size-4 text-muted-foreground" /></Link>
+              <Link href="/search" className="flex items-center gap-3 rounded-xl border bg-card px-4 py-4 text-sm font-medium transition-colors hover:bg-accent"><Search className="size-5 text-primary" /><TranslatedText k="nav.search" /><ArrowRight className="ml-auto size-4 text-muted-foreground" /></Link>
             </nav>
 
+            <div className="grid items-start gap-5 xl:grid-cols-[minmax(0,1fr)_320px]">
+            <section className="min-w-0 xl:col-start-1 xl:row-start-1">
+              <RecentDocuments />
+            </section>
             <section
-              className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"
+              className="grid gap-3 sm:grid-cols-3 xl:grid-cols-1 xl:col-start-2 xl:row-start-1"
               aria-label="Workspace statistics"
             >
               <StatCard
@@ -126,9 +128,7 @@ export default async function DashboardPage() {
               />
             </section>
 
-            <section>
-              <RecentDocuments />
-            </section>
+            </div>
           </div>
         </div>
       </main>
