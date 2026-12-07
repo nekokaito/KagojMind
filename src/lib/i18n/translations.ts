@@ -104,7 +104,7 @@ export const translations = {
       "Account created. Please check your email to confirm your account.",
 
     "dashboard.workspace": "Your workspace",
-    "dashboard.heroTitle": "Turn documents into knowledge.",
+    "dashboard.heroTitle": "Ready to explore your documents?",
     "dashboard.heroDescription":
       "Upload your documents, search your knowledge, and ask AI questions about your files.",
     "dashboard.indexed": "Indexed",
@@ -339,8 +339,8 @@ export const translations = {
     "landing.navHowRagWorks": "AI Search",
     "landing.navHowItWorks": "Workflow",
     "landing.eyebrow": "Your documents, powered by AI",
-    "landing.heroTitle": "Your documents hold answers.",
-    "landing.heroHighlight": "Find them faster.",
+    "landing.heroTitle": "Turn documents",
+    "landing.heroHighlight": "into knowledge.",
     "landing.heroDescription":
       "Turn your PDFs and DOCX files into knowledge. Summarize documents, ask questions in natural language, and find the information that matters.",
     "landing.start": "Let's start",
@@ -560,7 +560,7 @@ export const translations = {
       "অ্যাকাউন্ট তৈরি হয়েছে। নিশ্চিতকরণের জন্য আপনার ইমেইল দেখুন।",
 
     "dashboard.workspace": "আপনার কর্মক্ষেত্র",
-    "dashboard.heroTitle": "ডকুমেন্টকে জ্ঞানে রূপান্তর করুন।",
+    "dashboard.heroTitle": "আপনার ডকুমেন্ট পড়তে প্রস্তুত?",
     "dashboard.heroDescription":
       "ডকুমেন্ট আপলোড করুন, তথ্য অনুসন্ধান করুন এবং আপনার ফাইল সম্পর্কে এআই-কে প্রশ্ন করুন।",
     "dashboard.indexed": "ইনডেক্স করা হয়েছে",
@@ -793,8 +793,8 @@ export const translations = {
     "landing.navHowRagWorks": "এআই সার্চ",
     "landing.navHowItWorks": "কাজের ধাপ",
     "landing.eyebrow": "আপনার ডকুমেন্ট, AI-এর শক্তিতে",
-    "landing.heroTitle": "আপনার ডকুমেন্টেই আছে উত্তর।",
-    "landing.heroHighlight": "খুঁজে নিন আরও দ্রুত।",
+    "landing.heroTitle": "ডকুমেন্টকে",
+    "landing.heroHighlight": "জ্ঞানে রূপান্তর করুন।",
     "landing.heroDescription":
       "আপনার PDF ও DOCX ফাইলকে জ্ঞানে রূপান্তর করুন। ডকুমেন্টের সারাংশ তৈরি করুন, স্বাভাবিক ভাষায় প্রশ্ন করুন এবং প্রয়োজনীয় তথ্য খুঁজে নিন।",
     "landing.start": "শুরু করা যাক",
